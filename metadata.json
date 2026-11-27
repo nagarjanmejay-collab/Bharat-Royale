@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Royale 3D",
+  "description": "3D battle royale multiplayer game set across iconic Indian landmarks with online room codes and offline bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
